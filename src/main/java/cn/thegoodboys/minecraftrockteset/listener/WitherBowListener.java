@@ -49,13 +49,6 @@ public class WitherBowListener implements Listener {
             witherSkull.setMotion(player.getDirectionVector().multiply(force * 3));
             witherSkull.spawnToAll();
             player.getLevel().addSound(new Vector3(location.getX(), location.getY(), location.getZ()),Sound.MOB_WITHER_SHOOT,0.5f,0.5f);
-            new NukkitRunnable() {
-                @Override
-                public void run() {
-                    player.sendMessage("你发射了一个凋零骷髅");
-                    cancel();
-                }
-            }.runTaskLater(MinecraftRockTeset.getInstance(),20);
         }
     }
 
